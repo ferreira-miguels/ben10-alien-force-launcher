@@ -2,7 +2,7 @@
   "$schema": "https://recomplauncher.com/schema/recomplauncher.json",
   "format": 1,
   "name": "Ben 10: Alien Force (PS2)",
-  "repo": "SEU_USUARIO/ben10-alien-force-launcher",
+  "repo": "ferreira-miguels/ben10-alien-force-launcher",
   "inputs": [
     {
       "id": "game",
